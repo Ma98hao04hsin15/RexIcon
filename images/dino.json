@@ -1,6 +1,6 @@
 {
   "name": "小恐龍",
-  "description": "像素小恐龍 icon，31 色",
+  "description": "像素小恐龍 icon，共 71 色",
   "icons": [
     {
       "name": "小恐龍-黃色",
@@ -125,6 +125,166 @@
     {
       "name": "小恐龍-玫瑰粉",
       "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images/dino_31_rose.png"
+    },
+    {
+      "name": "小恐龍-向日葵",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_32_sunflower.png"
+    },
+    {
+      "name": "小恐龍-橘子",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_33_tangerine.png"
+    },
+    {
+      "name": "小恐龍-南瓜",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_34_pumpkin.png"
+    },
+    {
+      "name": "小恐龍-焦糖",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_35_caramel.png"
+    },
+    {
+      "name": "小恐龍-沙色",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_36_sand.png"
+    },
+    {
+      "name": "小恐龍-卡其",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_37_khaki.png"
+    },
+    {
+      "name": "小恐龍-摩卡",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_38_mocha.png"
+    },
+    {
+      "name": "小恐龍-巧克力",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_39_chocolate.png"
+    },
+    {
+      "name": "小恐龍-櫻桃紅",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_40_cherry.png"
+    },
+    {
+      "name": "小恐龍-酒紅",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_41_wine.png"
+    },
+    {
+      "name": "小恐龍-鮭魚粉",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_42_salmon.png"
+    },
+    {
+      "name": "小恐龍-腮紅粉",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_43_blush.png"
+    },
+    {
+      "name": "小恐龍-櫻花粉",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_44_sakura.png"
+    },
+    {
+      "name": "小恐龍-泡泡糖",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_45_bubblegum.png"
+    },
+    {
+      "name": "小恐龍-紫紅",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_46_fuchsia.png"
+    },
+    {
+      "name": "小恐龍-梅子紫",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_47_plum.png"
+    },
+    {
+      "name": "小恐龍-葡萄紫",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_48_grape.png"
+    },
+    {
+      "name": "小恐龍-丁香紫",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_49_lilac.png"
+    },
+    {
+      "name": "小恐龍-長春花藍",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_50_periwinkle.png"
+    },
+    {
+      "name": "小恐龍-鈷藍",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_51_cobalt.png"
+    },
+    {
+      "name": "小恐龍-寶藍",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_52_royal.png"
+    },
+    {
+      "name": "小恐龍-海洋藍",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_53_ocean.png"
+    },
+    {
+      "name": "小恐龍-冰藍",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_54_ice.png"
+    },
+    {
+      "name": "小恐龍-水藍",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_55_aqua.png"
+    },
+    {
+      "name": "小恐龍-土耳其藍",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_56_turquoise.png"
+    },
+    {
+      "name": "小恐龍-翡翠",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_57_jade.png"
+    },
+    {
+      "name": "小恐龍-祖母綠",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_58_emerald.png"
+    },
+    {
+      "name": "小恐龍-抹茶",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_59_matcha.png"
+    },
+    {
+      "name": "小恐龍-開心果",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_60_pistachio.png"
+    },
+    {
+      "name": "小恐龍-螢光綠",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_61_neon.png"
+    },
+    {
+      "name": "小恐龍-苔蘚綠",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_62_moss.png"
+    },
+    {
+      "name": "小恐龍-炭灰",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_63_charcoal.png"
+    },
+    {
+      "name": "小恐龍-石板灰",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_64_slate.png"
+    },
+    {
+      "name": "小恐龍-珍珠白",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_65_pearl.png"
+    },
+    {
+      "name": "小恐龍-奶油黃",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_66_butter.png"
+    },
+    {
+      "name": "小恐龍-芥末黃",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_67_mustard.png"
+    },
+    {
+      "name": "小恐龍-杏桃",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_68_apricot.png"
+    },
+    {
+      "name": "小恐龍-鐵鏽紅",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_69_rust.png"
+    },
+    {
+      "name": "小恐龍-午夜藍",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_70_midnight.png"
+    },
+    {
+      "name": "小恐龍-深青",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/images2/dino_71_teal_dark.png"
     }
   ]
 }
