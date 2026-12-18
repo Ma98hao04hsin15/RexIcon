@@ -1,0 +1,54 @@
+{
+  "name": "韓國電視台",
+  "description": "韓國電視台透明 logo，12 個",
+  "icons": [
+    {
+      "name": "tvN",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_tvn.png"
+    },
+    {
+      "name": "JTBC",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_jtbc.png"
+    },
+    {
+      "name": "MBC",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_mbc.png"
+    },
+    {
+      "name": "SBS",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_sbs.png"
+    },
+    {
+      "name": "KBS2",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_kbs2.png"
+    },
+    {
+      "name": "ENA",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_ena.png"
+    },
+    {
+      "name": "TVING",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_tving.png"
+    },
+    {
+      "name": "OCN",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_ocn.png"
+    },
+    {
+      "name": "NAVER TV",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_navertv.png"
+    },
+    {
+      "name": "Coupang Play",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_coupangplay.png"
+    },
+    {
+      "name": "Wavve",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_wavve.png"
+    },
+    {
+      "name": "V LIVE",
+      "url": "https://raw.githubusercontent.com/Ma98hao04hsin15/RexIcon/main/korea_tv/kr_vlive.png"
+    }
+  ]
+}
